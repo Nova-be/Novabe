@@ -818,6 +818,15 @@ body.mob.mdemo-on .simtap{display:none !important}
 .screen.root.bare .scroll{padding-bottom:128px}
 body.mob .screen.root.bare .scroll{padding-bottom:calc(100px + var(--hb))}
 
+/* v8: carpool, the fuller the car the better */
+.occ{width:100%;border-collapse:collapse;margin-top:10px;font-size:13.5px;font-variant-numeric:tabular-nums}
+.occ th,.occ td{padding:7px 4px;text-align:center;border-bottom:.5px solid rgba(14,27,77,.1)}
+.occ th:first-child,.occ td:first-child{text-align:left;color:var(--ink-2);font-weight:600}
+.occ th{font:800 12px var(--text);color:var(--ink-3)}
+.occ .on{background:var(--sky);color:var(--blue-ink);font-weight:800}
+.occ tr:last-child td{border-bottom:0}
+.earn .rows{width:100%}
+
 </style>
 </head>
 <body>
@@ -853,7 +862,7 @@ body.mob .screen.root.bare .scroll{padding-bottom:calc(100px + var(--hb))}
       <div class="mdemo" id="mdemo"><p id="mcap" aria-live="polite">The guided demo is starting.</p><div class="mdb"><button id="mdPlay" data-act="demoToggle">Pause</button><button data-act="demoExit">Exit the demo</button></div></div>
     </div>
     <aside class="side" id="side" aria-label="Demo panel"></aside>
-    <div id="qrSrc" hidden><svg viewBox="0 0 35 35" role="img" aria-label="QR code to the Novabê prototype"><rect width="35" height="35" fill="#fff"/><path d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM13 1h1v1h-1zM15 1h1v1h-1zM19 1h1v1h-1zM20 1h1v1h-1zM21 1h1v1h-1zM22 1h1v1h-1zM24 1h1v1h-1zM27 1h1v1h-1zM28 1h1v1h-1zM29 1h1v1h-1zM30 1h1v1h-1zM31 1h1v1h-1zM32 1h1v1h-1zM33 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM15 2h1v1h-1zM18 2h1v1h-1zM21 2h1v1h-1zM23 2h1v1h-1zM24 2h1v1h-1zM27 2h1v1h-1zM33 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM15 3h1v1h-1zM17 3h1v1h-1zM19 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM23 3h1v1h-1zM25 3h1v1h-1zM27 3h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM31 3h1v1h-1zM33 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM13 4h1v1h-1zM19 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM27 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM33 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM17 5h1v1h-1zM19 5h1v1h-1zM25 5h1v1h-1zM27 5h1v1h-1zM29 5h1v1h-1zM30 5h1v1h-1zM31 5h1v1h-1zM33 5h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM10 6h1v1h-1zM13 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM17 6h1v1h-1zM25 6h1v1h-1zM27 6h1v1h-1zM33 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM25 7h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM31 7h1v1h-1zM32 7h1v1h-1zM33 7h1v1h-1zM9 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM15 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM23 8h1v1h-1zM24 8h1v1h-1zM25 8h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM27 9h1v1h-1zM30 9h1v1h-1zM32 9h1v1h-1zM33 9h1v1h-1zM1 10h1v1h-1zM4 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM24 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM33 10h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM17 11h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM23 11h1v1h-1zM24 11h1v1h-1zM25 11h1v1h-1zM28 11h1v1h-1zM29 11h1v1h-1zM30 11h1v1h-1zM32 11h1v1h-1zM33 11h1v1h-1zM2 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM23 12h1v1h-1zM25 12h1v1h-1zM26 12h1v1h-1zM28 12h1v1h-1zM30 12h1v1h-1zM32 12h1v1h-1zM33 12h1v1h-1zM2 13h1v1h-1zM3 13h1v1h-1zM6 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM16 13h1v1h-1zM17 13h1v1h-1zM21 13h1v1h-1zM22 13h1v1h-1zM23 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM29 13h1v1h-1zM30 13h1v1h-1zM32 13h1v1h-1zM2 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM15 14h1v1h-1zM18 14h1v1h-1zM21 14h1v1h-1zM22 14h1v1h-1zM23 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM27 14h1v1h-1zM32 14h1v1h-1zM3 15h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM10 15h1v1h-1zM11 15h1v1h-1zM15 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM25 15h1v1h-1zM27 15h1v1h-1zM29 15h1v1h-1zM31 15h1v1h-1zM2 16h1v1h-1zM6 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM12 16h1v1h-1zM15 16h1v1h-1zM16 16h1v1h-1zM19 16h1v1h-1zM22 16h1v1h-1zM26 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM29 16h1v1h-1zM30 16h1v1h-1zM31 16h1v1h-1zM1 17h1v1h-1zM2 17h1v1h-1zM3 17h1v1h-1zM4 17h1v1h-1zM7 17h1v1h-1zM10 17h1v1h-1zM12 17h1v1h-1zM13 17h1v1h-1zM15 17h1v1h-1zM19 17h1v1h-1zM22 17h1v1h-1zM23 17h1v1h-1zM24 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM29 17h1v1h-1zM30 17h1v1h-1zM2 18h1v1h-1zM4 18h1v1h-1zM8 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM21 18h1v1h-1zM22 18h1v1h-1zM23 18h1v1h-1zM24 18h1v1h-1zM25 18h1v1h-1zM26 18h1v1h-1zM27 18h1v1h-1zM29 18h1v1h-1zM30 18h1v1h-1zM33 18h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM4 19h1v1h-1zM6 19h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM10 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM17 19h1v1h-1zM19 19h1v1h-1zM21 19h1v1h-1zM22 19h1v1h-1zM26 19h1v1h-1zM28 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM2 20h1v1h-1zM4 20h1v1h-1zM8 20h1v1h-1zM11 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM21 20h1v1h-1zM24 20h1v1h-1zM26 20h1v1h-1zM29 20h1v1h-1zM32 20h1v1h-1zM1 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM7 21h1v1h-1zM10 21h1v1h-1zM11 21h1v1h-1zM12 21h1v1h-1zM16 21h1v1h-1zM17 21h1v1h-1zM20 21h1v1h-1zM22 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM31 21h1v1h-1zM32 21h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM6 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM21 22h1v1h-1zM22 22h1v1h-1zM26 22h1v1h-1zM31 22h1v1h-1zM33 22h1v1h-1zM4 23h1v1h-1zM7 23h1v1h-1zM8 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM27 23h1v1h-1zM31 23h1v1h-1zM32 23h1v1h-1zM33 23h1v1h-1zM2 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM9 24h1v1h-1zM15 24h1v1h-1zM16 24h1v1h-1zM19 24h1v1h-1zM21 24h1v1h-1zM25 24h1v1h-1zM27 24h1v1h-1zM30 24h1v1h-1zM1 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM7 25h1v1h-1zM9 25h1v1h-1zM11 25h1v1h-1zM14 25h1v1h-1zM18 25h1v1h-1zM20 25h1v1h-1zM23 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM27 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM9 26h1v1h-1zM13 26h1v1h-1zM16 26h1v1h-1zM20 26h1v1h-1zM22 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM29 26h1v1h-1zM30 26h1v1h-1zM1 27h1v1h-1zM2 27h1v1h-1zM3 27h1v1h-1zM4 27h1v1h-1zM5 27h1v1h-1zM6 27h1v1h-1zM7 27h1v1h-1zM9 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM17 27h1v1h-1zM18 27h1v1h-1zM19 27h1v1h-1zM20 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM25 27h1v1h-1zM27 27h1v1h-1zM29 27h1v1h-1zM1 28h1v1h-1zM7 28h1v1h-1zM9 28h1v1h-1zM13 28h1v1h-1zM15 28h1v1h-1zM16 28h1v1h-1zM17 28h1v1h-1zM18 28h1v1h-1zM19 28h1v1h-1zM20 28h1v1h-1zM21 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM29 28h1v1h-1zM30 28h1v1h-1zM31 28h1v1h-1zM32 28h1v1h-1zM1 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM5 29h1v1h-1zM7 29h1v1h-1zM10 29h1v1h-1zM13 29h1v1h-1zM14 29h1v1h-1zM17 29h1v1h-1zM18 29h1v1h-1zM19 29h1v1h-1zM20 29h1v1h-1zM21 29h1v1h-1zM22 29h1v1h-1zM23 29h1v1h-1zM24 29h1v1h-1zM25 29h1v1h-1zM26 29h1v1h-1zM27 29h1v1h-1zM28 29h1v1h-1zM29 29h1v1h-1zM31 29h1v1h-1zM32 29h1v1h-1zM33 29h1v1h-1zM1 30h1v1h-1zM3 30h1v1h-1zM4 30h1v1h-1zM5 30h1v1h-1zM7 30h1v1h-1zM9 30h1v1h-1zM10 30h1v1h-1zM11 30h1v1h-1zM12 30h1v1h-1zM17 30h1v1h-1zM20 30h1v1h-1zM22 30h1v1h-1zM28 30h1v1h-1zM30 30h1v1h-1zM33 30h1v1h-1zM1 31h1v1h-1zM3 31h1v1h-1zM4 31h1v1h-1zM5 31h1v1h-1zM7 31h1v1h-1zM9 31h1v1h-1zM11 31h1v1h-1zM16 31h1v1h-1zM17 31h1v1h-1zM18 31h1v1h-1zM19 31h1v1h-1zM22 31h1v1h-1zM24 31h1v1h-1zM27 31h1v1h-1zM28 31h1v1h-1zM30 31h1v1h-1zM1 32h1v1h-1zM7 32h1v1h-1zM13 32h1v1h-1zM18 32h1v1h-1zM19 32h1v1h-1zM20 32h1v1h-1zM21 32h1v1h-1zM23 32h1v1h-1zM24 32h1v1h-1zM27 32h1v1h-1zM28 32h1v1h-1zM29 32h1v1h-1zM33 32h1v1h-1zM1 33h1v1h-1zM2 33h1v1h-1zM3 33h1v1h-1zM4 33h1v1h-1zM5 33h1v1h-1zM6 33h1v1h-1zM7 33h1v1h-1zM9 33h1v1h-1zM13 33h1v1h-1zM14 33h1v1h-1zM15 33h1v1h-1zM18 33h1v1h-1zM19 33h1v1h-1zM20 33h1v1h-1zM22 33h1v1h-1zM23 33h1v1h-1zM24 33h1v1h-1zM26 33h1v1h-1zM27 33h1v1h-1zM29 33h1v1h-1zM31 33h1v1h-1z" fill="#0E1B4D"/></svg></div>
+    <div id="qrSrc" hidden><svg viewBox="0 0 31 31" role="img" aria-label="QR code to the Novabê prototype"><rect width="31" height="31" fill="#fff"/><path d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM12 1h1v1h-1zM13 1h1v1h-1zM14 1h1v1h-1zM15 1h1v1h-1zM16 1h1v1h-1zM19 1h1v1h-1zM21 1h1v1h-1zM23 1h1v1h-1zM24 1h1v1h-1zM25 1h1v1h-1zM26 1h1v1h-1zM27 1h1v1h-1zM28 1h1v1h-1zM29 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM11 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM19 2h1v1h-1zM23 2h1v1h-1zM29 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM21 3h1v1h-1zM23 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM27 3h1v1h-1zM29 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM18 4h1v1h-1zM19 4h1v1h-1zM23 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM29 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM12 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM19 5h1v1h-1zM23 5h1v1h-1zM25 5h1v1h-1zM26 5h1v1h-1zM27 5h1v1h-1zM29 5h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM17 6h1v1h-1zM21 6h1v1h-1zM23 6h1v1h-1zM29 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM24 7h1v1h-1zM25 7h1v1h-1zM26 7h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM10 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM19 8h1v1h-1zM21 8h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM14 9h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM20 9h1v1h-1zM24 9h1v1h-1zM27 9h1v1h-1zM29 9h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM11 10h1v1h-1zM13 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM28 10h1v1h-1zM29 10h1v1h-1zM1 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1zM12 11h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM17 11h1v1h-1zM20 11h1v1h-1zM21 11h1v1h-1zM25 11h1v1h-1zM26 11h1v1h-1zM27 11h1v1h-1zM29 11h1v1h-1zM1 12h1v1h-1zM3 12h1v1h-1zM5 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM11 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM19 12h1v1h-1zM22 12h1v1h-1zM26 12h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM24 13h1v1h-1zM29 13h1v1h-1zM1 14h1v1h-1zM5 14h1v1h-1zM8 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM15 14h1v1h-1zM18 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM23 14h1v1h-1zM24 14h1v1h-1zM28 14h1v1h-1zM29 14h1v1h-1zM1 15h1v1h-1zM2 15h1v1h-1zM3 15h1v1h-1zM7 15h1v1h-1zM10 15h1v1h-1zM12 15h1v1h-1zM13 15h1v1h-1zM16 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM29 15h1v1h-1zM1 16h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM9 16h1v1h-1zM11 16h1v1h-1zM12 16h1v1h-1zM14 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM19 16h1v1h-1zM21 16h1v1h-1zM23 16h1v1h-1zM24 16h1v1h-1zM1 17h1v1h-1zM3 17h1v1h-1zM4 17h1v1h-1zM6 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM10 17h1v1h-1zM12 17h1v1h-1zM13 17h1v1h-1zM14 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM20 17h1v1h-1zM23 17h1v1h-1zM29 17h1v1h-1zM4 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM21 18h1v1h-1zM23 18h1v1h-1zM24 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM29 18h1v1h-1zM1 19h1v1h-1zM2 19h1v1h-1zM6 19h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM12 19h1v1h-1zM13 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM20 19h1v1h-1zM23 19h1v1h-1zM26 19h1v1h-1zM29 19h1v1h-1zM3 20h1v1h-1zM5 20h1v1h-1zM12 20h1v1h-1zM15 20h1v1h-1zM17 20h1v1h-1zM22 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM1 21h1v1h-1zM2 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM5 21h1v1h-1zM6 21h1v1h-1zM7 21h1v1h-1zM10 21h1v1h-1zM11 21h1v1h-1zM12 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM16 21h1v1h-1zM17 21h1v1h-1zM21 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM28 21h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM21 22h1v1h-1zM25 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM29 22h1v1h-1zM1 23h1v1h-1zM2 23h1v1h-1zM3 23h1v1h-1zM4 23h1v1h-1zM5 23h1v1h-1zM6 23h1v1h-1zM7 23h1v1h-1zM9 23h1v1h-1zM10 23h1v1h-1zM11 23h1v1h-1zM12 23h1v1h-1zM16 23h1v1h-1zM17 23h1v1h-1zM21 23h1v1h-1zM23 23h1v1h-1zM25 23h1v1h-1zM29 23h1v1h-1zM1 24h1v1h-1zM7 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM13 24h1v1h-1zM14 24h1v1h-1zM16 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM25 24h1v1h-1zM28 24h1v1h-1zM1 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM5 25h1v1h-1zM7 25h1v1h-1zM10 25h1v1h-1zM11 25h1v1h-1zM12 25h1v1h-1zM14 25h1v1h-1zM16 25h1v1h-1zM17 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM22 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM1 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM7 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM14 26h1v1h-1zM16 26h1v1h-1zM17 26h1v1h-1zM19 26h1v1h-1zM20 26h1v1h-1zM21 26h1v1h-1zM25 26h1v1h-1zM26 26h1v1h-1zM27 26h1v1h-1zM29 26h1v1h-1zM1 27h1v1h-1zM3 27h1v1h-1zM4 27h1v1h-1zM5 27h1v1h-1zM7 27h1v1h-1zM9 27h1v1h-1zM11 27h1v1h-1zM13 27h1v1h-1zM16 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM25 27h1v1h-1zM28 27h1v1h-1zM29 27h1v1h-1zM1 28h1v1h-1zM7 28h1v1h-1zM11 28h1v1h-1zM13 28h1v1h-1zM21 28h1v1h-1zM22 28h1v1h-1zM23 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM1 29h1v1h-1zM2 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM5 29h1v1h-1zM6 29h1v1h-1zM7 29h1v1h-1zM9 29h1v1h-1zM10 29h1v1h-1zM12 29h1v1h-1zM13 29h1v1h-1zM14 29h1v1h-1zM16 29h1v1h-1zM17 29h1v1h-1zM21 29h1v1h-1zM22 29h1v1h-1zM26 29h1v1h-1zM29 29h1v1h-1z" fill="#0E1B4D"/></svg></div>
   </main>
 </div>
 <script>
@@ -1006,7 +1015,7 @@ const kg=x=>x<10?r1(x).toFixed(1):nf(x);
 const P={feeOn:.5,feeTop:.92,feeMax:2.9,feeMin:.71,resFree:50,
   crowdOn:.8,crowdOk:.65,credPerFull:160,personal:1.3,habitMin:6,
   kmRate:.59,stopRate:.47,vanShopDay:10.68,vanParcelDay:30.95,bikeHour:6,bizBase:40,bizPeak:40,
-  incentive:2,cpDriver:150,cpPass:20,cpDisc:[1,1.25,1.5],tripCap:199,shopShare:.2,
+  incentive:2,cpPassBase:40,cpPassCong:60,cpDrvBase:50,cpDrvCong:70,cpOcc:[1,1.25,1.5],tripCap:199,shopShare:.2,
   shareRun:.5,shareCred:.25,shareBus:.25,cityCommitted:38000,taper:.25,cv:.01,
   window:25,greenMin:60,greenNeeded:4,streakStep:.025,streakCap:.10,club:80,leagueMin:4,ticketsMax:3};
 /* kg CO2e per passenger-km (public modes) or per vehicle-km (cars); placeholders */
@@ -1042,7 +1051,7 @@ const allowed=o=>{const M=S.trav.modes;return o.legs.every(l=>l.m==='walk'||M[wa
 /* ===== state ===== */
 const S0=()=>({mode:'trav',clock:495,route:'r1',sort:'best',rtab:'near',rcat:'all',ranks:'league',teams:'prog',prog:'week',deliv:'d1',
   layers:{transit:1,shared:1,car:1},sheet:null,
-  trav:{name:'Miguel',credits:120,score:0,at:'arroios',habit:'reg',moved:null,movedToday:false,vouchers:[],bill:[],trips:0,modes:{pt:1,shut:1,gira:1,scoot:1,pool:1,hail:1,car:0},offers:[]},ask:[],
+  trav:{name:'Miguel',credits:120,score:0,at:'arroios',habit:'reg',moved:null,movedToday:false,vouchers:[],bill:[],trips:0,modes:{pt:1,shut:1,gira:1,scoot:1,pool:1,hail:1,car:0},offers:[],cpBuy:null},ask:[],
   cp:{tab:'find',route:'r3'},
   biz:{name:'Mercearia Girassol',credits:0,score:430,bill:[{l:'1 to 18 November: 22 deliveries, net of discounts',e:89.2,k:'item'}],avoided:49.5,saved:84,jobs:22,clean:15,total:22,offer:{on:false,eur:2},footfall:37},
   emp:{challenge:null,exported:false,shuttles:[{id:'sh1',from:'Alameda',via:'Lagoas Park, Oeiras',to:'Nova SBE, Carcavelos',times:['07:40','08:10','08:40'],seats:30,open:8,cost:5400,
@@ -1099,19 +1108,28 @@ const SRC={open:'open data',agr:'by agreement',new:'new hardware'};
 const MC={shuttle:'#12A4A0',walk:'#B4C0D4',Green:'#17A06B',Blue:'#2F6FDE',Red:'#D6456F',train:'#5B6B8C',bus:'#2B3A8C',bike:'#0096C7',scooter:'#0096C7',carpool:'#0E1B4D',hail:'#3D4A6B',car:'#3D4A6B',park:'#8E9BB6'};
 /* drivers who share all or part of a route: the user's carpool idea */
 const DRIVERS={
-  r1:[{id:'rodrigo',name:'Rodrigo',veh:'petrol',model:'Seat Ibiza',occ:3,seats:1,rating:4.8,rides:41,home:'Arroios',goes:'Carcavelos',pick:'Av. Almirante Reis',drop:'Nova SBE',full:1,seat:2.5,why:'fuel and toll'},
-      {id:'sofia',name:'Sofia',veh:'hybrid',model:'Toyota Yaris',occ:2,seats:2,rating:4.9,rides:17,home:'Arroios',goes:'Oeiras',pick:'Arroios metro exit',drop:'Algés station',seat:1.6,why:'fuel'}],
-  r3:[{id:'marta',name:'Marta',veh:'electric',model:'Peugeot e-208',occ:2,seats:2,rating:4.9,rides:23,home:'Carcavelos',goes:'Parque das Nações',pick:'Nova SBE gate',drop:'Cais do Sodré',detour:2,seat:1.8,why:'charging'},
-      {id:'alessandro',name:'Alessandro',veh:'petrol',model:'VW Golf',occ:3,seats:1,rating:4.7,rides:58,home:'Cascais',goes:'Chiado',pick:'Nova SBE gate',drop:'Chiado',full:1,seat:2.5,why:'fuel and toll'},
-      {id:'carolina',name:'Carolina',veh:'hybrid',model:'Toyota Corolla',occ:2,seats:3,rating:5.0,rides:9,home:'Carcavelos',goes:'Alcântara',pick:'Carcavelos station',drop:'Alcântara',late:20,seat:1.5,why:'fuel'}],
+  r1:[{id:'rodrigo',name:'Rodrigo',veh:'petrol',model:'Seat Ibiza',occ:3,seats:1,rating:4.8,rides:41,home:'Arroios',goes:'Carcavelos',pick:'Av. Almirante Reis',drop:'Nova SBE',full:1,cost:3.45,why:'fuel and A5 toll'},
+      {id:'sofia',name:'Sofia',veh:'hybrid',model:'Toyota Yaris',occ:2,seats:2,rating:4.9,rides:17,home:'Arroios',goes:'Oeiras',pick:'Arroios metro exit',drop:'Algés station',cost:.8,why:'fuel'}],
+  r3:[{id:'marta',name:'Marta',veh:'electric',model:'Peugeot e-208',occ:2,seats:2,rating:4.9,rides:23,home:'Carcavelos',goes:'Parque das Nações',pick:'Nova SBE gate',drop:'Cais do Sodré',detour:2,cost:1.2,why:'charging'},
+      {id:'alessandro',name:'Alessandro',veh:'petrol',model:'VW Golf',occ:3,seats:1,rating:4.7,rides:58,home:'Cascais',goes:'Chiado',pick:'Nova SBE gate',drop:'Chiado',full:1,cost:3.65,why:'fuel and A5 toll'},
+      {id:'carolina',name:'Carolina',veh:'hybrid',model:'Toyota Corolla',occ:2,seats:3,rating:5.0,rides:9,home:'Carcavelos',goes:'Alcântara',pick:'Carcavelos station',drop:'Alcântara',late:20,cost:1.2,why:'fuel'}],
   r2:[]};
 const DRV_ORDER=['rodrigo','sofia','marta','alessandro','carolina'],drvIx=d=>DRV_ORDER.indexOf(d.id)+1;
-/* carpool money, inside the €2 per eligible participant per trip: the passenger gets a discount that grows with the
-   people in the car plus a few credits; the driver gets credits. The streak bonus stays inside the cap. */
-const cpDisc=occ=>P.cpDisc[clamp(occ-2,0,P.cpDisc.length-1)];
-/* drivers set the seat price, up to a cap: the trip's fuel or charging plus tolls, per seat */
+/* carpool money: no discount is applied automatically. Carpoolers earn credits, more when the route is congested and
+   more when the car is fuller; they spend them in shops or on mobility discounts, including on the ride itself.
+   The seat price is the trip's fuel or charging plus tolls, shared by everyone in the car, so a fuller car costs less.
+   Inside the €2 per eligible participant per trip, with the streak bonus. */
+const cpOcc=occ=>P.cpOcc[clamp(occ-2,0,P.cpOcc.length-1)];
+const seatOf=(cost,occ)=>Math.max(.05,Math.round(cost/occ*20)/20);
+Object.values(DRIVERS).flat().forEach(d=>d.seat=seatOf(d.cost,d.occ));
 const PERKM={petrol:.1,diesel:.09,hybrid:.08,electric:.06},TOLL={r1:1.55,r3:1.55,r2:0};
-const seatCap=(rid,veh)=>r2(ROUTES[rid].carKm*PERKM[veh]+TOLL[rid]);
+const tripCost=(rid,veh)=>r2(ROUTES[rid].carKm*PERKM[veh]+TOLL[rid]);
+/* congestion on the route now, 0 to 1, from the same forecast that prices the fee */
+function cgOf(rid,t){const zs=ROUTES[rid].chg||[],h=t/60,n=x=>clamp((x-P.feeOn)/(P.feeTop-P.feeOn),0,1);return zs.length?Math.max(...zs.map(z=>n(ztraffic(z,h)))):n(traffic(h))}
+const cgTxt=x=>x>=.8?'very heavy':x>=.5?'heavy':x>=.2?'moderate':'light';
+const cpCr=(role,occ,x,bf=acct().bf)=>r5((role==='drv'?P.cpDrvBase+P.cpDrvCong*x:P.cpPassBase+P.cpPassCong*x)*cpOcc(occ)*bf);
+/* discounts a carpool passenger can buy with credits on a ride: 50, 100 or 150 credits, never more than the ride costs */
+const cpBuyOpts=(pre,have)=>[50,100,150].map(cr=>({cr,eur:r2(cr*P.cv),ok:have>=cr})).filter(b=>b.eur<=pre);
 const hot=x=>x>=.8;
 const crowdTxt=x=>(x>=.8?'Full':x>=.6?'Busy':'Seats free')+', '+pct(x);
 function legKit(c){
@@ -1144,11 +1162,12 @@ function withBonus(rows){const sum=rows.reduce((a,x)=>a+x.n,0),m=streakMult();if
 /* credits are paid for two things only: moving a full peak trip (the offer) and carpooling */
 function credits(o,c,rid){const out=[],mv=S.trav.moved;
   if(o.metro&&mv&&mv.rid===rid&&mv.to===c.t)out.push({l:'Moved off the full '+fmt(mv.from+ROUTES[rid].metroOff)+' metro',n:Math.min(mv.n,P.tripCap),moved:1});
-  if(o.drv)out.push({l:'Carpool reward, passenger',n:r5(P.cpPass*c.bf),cp:1});
+  if(o.drv){const x=cgOf(rid,c.t);out.push({l:'Carpool, '+cgTxt(x)+' traffic, '+o.drv.occ+' in the car',n:Math.min(cpCr('pass',o.drv.occ,x,c.bf),P.tripCap),cp:1})}
   return withBonus(out)}
 function mk(rid,c,id,name,legs,costs,f){const R=ROUTES[rid],chg=f.chg||(f.zone?R.chg:[]);
   if(f.div)chg.forEach(z=>{const fee=c.fz[z];if(fee>0)costs.push({l:'Congestion fee, '+ZONES[z].long+(f.div>1?', split '+f.div+' ways':''),e:r2(fee/f.div),k:'fee',z})});
-  if(f.drv)costs.push({l:'Carpool discount, '+f.drv.occ+' in the car, paid by the closed account',e:-cpDisc(f.drv.occ),k:'fund',cpd:1});
+  const bt=f.drv&&S.trav.cpBuy&&S.trav.cpBuy.id===rid+'-'+id?S.trav.cpBuy:null;
+  if(bt)costs.push({l:'Discount bought with '+bt.cr+' credits',e:-bt.eur,k:'cred',cr:bt.cr});
   const v=f.pool&&S.trav.vouchers.find(v=>v.kind==='mob'&&!v.used);
   if(v)costs.push({l:'Voucher, paid by the closed account',e:-v.eur,k:'fund'});
   const o={id:rid+'-'+id,rid,name,legs,costs,...f};
@@ -1160,7 +1179,7 @@ function mk(rid,c,id,name,legs,costs,f){const R=ROUTES[rid],chg=f.chg||(f.zone?R
 function scoreAll(rid,list){const car=ROUTES[rid].carKm*EF.car.petrol,fast=Math.min(...list.map(o=>o.min)),real=list.filter(o=>o.min<=fast+P.window),best=Math.min(...real.map(o=>o.co2));
   list.forEach(o=>{o.carCo2=car;o.best=best;o.fast=fast;o.inWin=o.min<=fast+P.window;o.co2Saved=Math.max(0,car-o.co2);
     o.ii=car-best<.3?null:Math.round(clamp((car-o.co2)/(car-best),0,1)*100);o.green=o.ii!=null&&o.ii>=P.greenMin});return list}
-function drvOpt(rid,c,L,O,d){const fn=d.name.split(' ')[0],tr=c.tr,seat=est('Seat price set by '+fn+': '+d.why,d.seat);
+function drvOpt(rid,c,L,O,d){const fn=d.name.split(' ')[0],tr=c.tr,seat=est('Seat: '+d.why+' shared by '+d.occ,d.seat);
   if(rid==='r1'){if(d.id==='rodrigo')return O('cp-rodrigo','Carpool with '+fn,[L.walk('Home','the pickup on Av. Almirante Reis',3),L.pool('Av. Almirante Reis','Nova SBE',Math.round(23+8*tr),19,d),L.walk('Drop-off','Nova SBE',2)],[seat],{modes:1,pool:1,div:3,zone:1,drv:d});
     return O('cp-sofia','Carpool with '+fn+' + train',[L.walk('Home','Arroios metro exit',4),L.pool('Arroios','Algés station',Math.round(14+6*tr),11,d),L.walk('Car','the train platform',2),L.train('Algés','Carcavelos',11,26),L.walk('Carcavelos station','Nova SBE',15)],[seat,pass('Train')],{modes:2,pool:1,div:2,chg:['a5'],drv:d})}
   if(d.id==='marta')return O('cp-marta','Carpool with '+fn,[L.walk('Nova SBE','the campus gate',2),L.pool('Nova SBE gate','Cais do Sodré',Math.round(22+8*tr),19,d),L.walk('Cais do Sodré','Chiado',11)],[seat],{modes:1,pool:1,div:2,chg:['bs'],drv:d});
@@ -1518,7 +1537,7 @@ function delLine(c,D){const f=delFee(D,c),end=winEnd('del',c.t);return `<div cla
 function tlHTML(L,t0,i){let t=t0;return `<ol class="tl">${L.map((l,k)=>{const st=i==null?'':k<i?'done':k===i?'now':'todo',at=t;t+=l.min+(l.wait||0);
   return `<li class="${st} ${l.m==='walk'?'walk':''}" style="--c:${l.col}"><time>${fmt(at)}</time><span class="nd">${ic(st==='done'?'check':l.m)}</span><div><b>${l.t}</b> <span class="src">${l.min} min${l.wait?`, about ${l.wait} min wait`:''}</span>
     <div class="ab">${l.b?l.a+' to '+l.b:l.a}</div>${l.live?`<div class="lv">${chip(l.hot?'hot':l.veh==='electric'?'ev':'',l.live,l.veh?VEH[l.veh].ic:'')}<span class="src">${SRC[l.src]}</span></div>`:''}</div></li>`}).join('')}</ol>`}
-function costRows(costs){return `<div class="rows">${costs.map(x=>`<div class="rw"><span>${x.l}${x.k==='est'?' <span class="src">est.</span>':''}</span><b>${x.k==='pass'?'In your pass':x.k==='emp'?chip('ok','€0.00'):x.k==='fee'?feeChip(eur(x.e)):x.k==='fund'?chip('blue',eur(x.e)):eur(x.e)}</b></div>`).join('')}</div>`}
+function costRows(costs){return `<div class="rows">${costs.map(x=>`<div class="rw"><span>${x.l}${x.k==='est'?' <span class="src">est.</span>':''}</span><b>${x.k==='pass'?'In your pass':x.k==='emp'?chip('ok','€0.00'):x.k==='fee'?feeChip(eur(x.e)):x.k==='fund'?chip('blue',eur(x.e)):x.k==='cred'?chip('cr',eur(x.e)):eur(x.e)}</b></div>`).join('')}</div>`}
 const routeChips=(o,fast,cheap)=>{const iss=o.legs.find(l=>l.hot),cp=o.legs.find(l=>l.m==='carpool');
   return `${o.min===fast?chip('ok','Fastest'):''}${o.cost===cheap?chip('ok','Cheapest'):''}${iss?chip('hot',iss.short||iss.live):''}${cp?vehChip(cp.veh):''}${cp&&!o.drv.full?chip('blue','Part of the way'):''}${o.fee?feeChip(eur(o.fee)+' congestion fee'):''}${o.shuttle?chip('blue','Paid by employers'):''}${o.crN?crChip(o.crN):''}`};
 
@@ -1586,7 +1605,7 @@ function cpCard(o){const d=o.drv,cp=o.legs.find(l=>l.m==='carpool');let t=0,a=0,
   return `<button class="cp" data-act="driver" data-arg="${o.id}"><span class="who">${av(d.name,drvIx(d))}<span style="flex:1;min-width:0"><b>${d.name.split(' ')[0]} · ${d.rating.toFixed(1)}</b><small>${d.model}</small></span>${vehChip(d.veh)}</span>
     <span class="shared"><span class="seg2"><i style="left:${a/t*100}%;width:${(b-a)/t*100}%"></i></span><span class="src">${d.full?'whole trip':'part of the way'}</span></span>
     <span class="sub">${cp.a} to ${cp.b}${d.late?`, leaves in ${d.late} min`:''}</span>
-    <span class="spread"><span class="chips">${imChip(o.ii)}${chip('blue','−'+eur(cpDisc(d.occ)))}${o.fee?feeChip(eur(o.fee)):''}</span><b class="num">${eur(o.cost)}</b></span></button>`}
+    <span class="spread"><span class="chips">${imChip(o.ii)}${crChip(o.crN)}${o.fee?feeChip(eur(o.fee)):''}</span><b class="num">${eur(o.cost)}</b></span></button>`}
 /* the merge diagram: the driver's route joins and leaves yours */
 function mergeSVG(o){const R=ROUTES[o.rid],d=o.drv,W=353,x0=24,x1=W-24,span=x1-x0;let t=0;const pos=o.legs.filter(l=>l.m!=='park').map(l=>{const a=t;t+=l.min+(l.wait||0);return{l,a,b:t}});
   const X=v=>x0+span*v/t,cp=pos.find(p=>p.l.m==='carpool'),px=X(cp.a+(cp.l.wait||0)),dx=X(cp.b),yU=104,yD=34,ds=Math.max(18,px-80),de=Math.min(W-18,dx+80);
@@ -1615,21 +1634,41 @@ V.driver=id=>{const c=ctx(),o=findOpt(id,c);if(!o)return'';const d=o.drv,cp=o.le
       <div class="rows" style="margin-top:10px">${cmp.map(x=>{const v=x.legs.find(l=>l.m==='carpool');return `<div><div class="spread" style="font-size:13.5px"><span>${x.drv?x.drv.name.split(' ')[0]+', '+VEH[v.veh].t.toLowerCase():x.name}</span><b class="num">${x.ii??'–'}</b></div><div class="bar" style="height:8px;margin-top:4px"><i style="width:${x.ii||0}%;--c:${x.id===o.id?'var(--green)':'#B5E6CC'}"></i></div></div>`}).join('')}</div>
       <p class="fine" style="margin-top:10px">An electric car emits about a third of a petrol car per km, and the emissions are split between everyone in it.</p></div>
     <div class="card"><div class="spread"><h3>${o.min} min, ${eur(o.cost)}</h3>${ring(o.ii,{size:44,stroke:5})}</div>${costRows(o.costs)}
-      <p class="fine" style="margin-top:8px">${d.name.split(' ')[0]} sets the seat price, up to Novabê’s cap of ${eur(seatCap(o.rid,d.veh))}: the trip’s ${d.veh==='electric'?'charging':'fuel'} plus tolls. The closed account pays ${eur(cpDisc(d.occ))} of it as your carpool discount, more when more people share the car.${o.fee?` ${d.name.split(' ')[0]} drives through the ${areaList(o.chgs.filter(z=>ctx().fz[z]>0))} while charged, so the congestion fee is split between the ${d.occ} people in the car.`:` There is no congestion fee on ${d.name.split(' ')[0]}’s route right now.`}</p></div>
-    <div class="card"><h3>What you each earn</h3><div class="rows"><div class="rw"><span>You, the passenger</span><b>${crChip(o.crN)}</b></div><div class="rw"><span>${d.name.split(' ')[0]}, the driver</span><b>${crChip(r5(P.cpDriver*c.bf))}</b></div></div>
-      <p class="fine" style="margin-top:8px">With the discount, each of you gets less than €${P.incentive} from the closed account for this trip.</p></div>
+      <p class="fine" style="margin-top:8px">The seat price is ${d.name.split(' ')[0]}’s ${d.why} for the trip, ${eur(d.cost)}, shared by the ${d.occ} people in the car: sharing costs, never a fare.${o.fee?` ${d.name.split(' ')[0]} drives through the ${areaList(o.chgs.filter(z=>ctx().fz[z]>0))} while charged, so the congestion fee is split between the ${d.occ} people in the car.`:` There is no congestion fee on ${d.name.split(' ')[0]}’s route right now.`}</p></div>
+    ${cpEarn(o,c)}${cpBuyCard(o)}${cpFuller(o,c)}
     <div class="cta"><button class="btn" data-act="request" data-arg="${o.id}">Request a seat with ${d.name.split(' ')[0]}</button></div></div>`};
+
+/* ---------- carpool money on the driver page ---------- */
+function cpEarn(o,c){const d=o.drv,x=cgOf(o.rid,c.t),fn=d.name.split(' ')[0],dr=Math.min(cpCr('drv',d.occ,x,c.bf),P.tripCap);
+  return `<div class="card"><div class="spread"><h3>What you each earn</h3>${chip(x>=.5?'tk':'',cgTxt(x)[0].toUpperCase()+cgTxt(x).slice(1)+' traffic')}</div><div class="rows"><div class="rw"><span>You, the passenger</span><b>${crChip(o.crN)}</b></div><div class="rw"><span>${fn}, the driver</span><b>${crChip(dr)}</b></div></div>
+    <p class="fine" style="margin-top:8px">Carpool credits follow the traffic on this route: the heavier it is, the more you both earn. No discount is applied automatically; spend your credits on this ride, on other mobility discounts or in shops. Each of you gets less than €${P.incentive} for a trip.</p></div>`}
+function cpBuyCard(o){const U=S.trav,mine=U.cpBuy&&U.cpBuy.id===o.id?U.cpBuy:null,pre=r2(o.cost+(mine?mine.eur:0)),opts=cpBuyOpts(pre,U.credits);
+  return `<div class="card cpbuy"><div class="spread"><h3>Discounts you can buy on this ride</h3><span class="src">you have ${U.credits} credits</span></div>
+    ${opts.length?`<div class="pick" style="margin-top:10px">${opts.map(b=>`<button data-act="cpBuy" data-arg="${o.id}|${b.cr}" aria-pressed="${!!mine&&mine.cr===b.cr}" ${b.ok?'':'disabled'}><span><b>${eur(b.eur)} off this ride</b><small>${b.ok?'You pay '+eur(r2(pre-b.eur))+' instead of '+eur(pre):'You need '+(b.cr-U.credits)+' more credits'}</small></span><span class="cost"><span class="coin">+</span>${b.cr}</span></button>`).join('')}</div>`
+      :`<p class="sub" style="margin-top:6px">This ride costs less than the smallest discount, ${eur(.5)}.</p>`}
+    <p class="fine" style="margin-top:8px">${mine?`${mine.cr} credits will be spent when the ride is proven. Tap it again to cancel.`:'100 credits = €1. The closed account pays the discount to the driver, so the driver still gets the full shared cost.'}</p></div>`}
+function cpFuller(o,c){const d=o.drv,x=cgOf(o.rid,c.t),fee=o.chgs.reduce((a,z)=>a+c.fz[z],0),cols=[2,3,4];
+  return `<div class="card"><h3>The fuller the car, the better</h3><table class="occ"><thead><tr><th>People in the car</th>${cols.map(n=>`<th class="${n===d.occ?'on':''}">${n}</th>`).join('')}</tr></thead><tbody>
+    <tr><td>Your share of the cost</td>${cols.map(n=>`<td class="${n===d.occ?'on':''}">${eur(r2(seatOf(d.cost,n)+(fee?r2(fee/n):0)))}</td>`).join('')}</tr>
+    <tr><td>Your credits</td>${cols.map(n=>`<td class="${n===d.occ?'on':''}">${cpCr('pass',n,x,c.bf)}</td>`).join('')}</tr></tbody></table>
+    <p class="fine" style="margin-top:8px">Now ${d.occ} in the car. Each extra person lowers everyone’s share of the trip cost${fee?' and the congestion fee':''} and raises the credits: ×${P.cpOcc.join(' / ×')} with ${cols.join(' / ')}${'+'} people. Before the streak bonus.</p></div>`}
 
 /* ---------- carpool hub: find a ride, or offer the free seats in your own car ---------- */
 function cpRow(o){const d=o.drv,cp=o.legs.find(l=>l.m==='carpool'),c=ctx(),pick=c.t+o.legs[0].min+(o.legs[0].wait||0)+(cp.wait||0);
   return `<button class="cprow" data-act="driver" data-arg="${o.id}"><span class="who">${av(d.name,drvIx(d),44)}<span style="flex:1;min-width:0"><b>${d.name} · ${d.rating.toFixed(1)}</b><small>${d.model}, ${d.occ} in the car with you</small></span>${ring(o.ii,{size:38,stroke:4,fs:12})}</span>
     <span class="sub">${cp.a} at ${fmt(pick)}, to ${cp.b}</span>
-    <span class="cpp"><span><small>Seat</small><b>${eur(d.seat)}</b></span><span><small>Discount</small><b class="dn">−${eur(cpDisc(d.occ))}</b></span><span><small>You pay</small><b>${eur(o.cost)}</b></span><span><small>You earn</small><b>${crChip(o.crN)}</b></span></span>${o.fee?`<span class="fine">You pay includes ${eur(o.fee)}, your share of the congestion fee on the ${areaList(o.chgs.filter(z=>c.fz[z]>0))}.</span>`:''}</button>`}
-const cpRules=()=>{const b=acct().bf;return `<div class="card"><h3>How carpool rewards work</h3><div class="rows">
-  <div class="rw"><span>Passenger discount, with 2 / 3 / 4+ in the car</span><b>${P.cpDisc.map(eur).join(' / ')}</b></div>
-  <div class="rw"><span>Passenger credits</span><b>${crChip(r5(P.cpPass*b))}</b></div><div class="rw"><span>Driver credits</span><b>${crChip(r5(P.cpDriver*b))}</b></div>
-  <div class="rw"><span>Congestion fee</span><b>split by all in the car</b></div></div>
-  <p class="fine" style="margin-top:8px">The closed account pays the discount to the driver, so drivers get their full price. With the streak bonus, no one gets more than €${P.incentive} for a trip. Shared ride-hailing earns no credits.</p></div>`};
+    <span class="cpp"><span><small>Seat</small><b>${eur(d.seat)}</b></span><span><small>Fee share</small><b>${eur(o.fee)}</b></span><span><small>You pay</small><b>${eur(o.cost)}</b></span><span><small>You earn</small><b>${crChip(o.crN)}</b></span></span>${o.fee?`<span class="fine">You pay includes ${eur(o.fee)}, your share of the congestion fee on the ${areaList(o.chgs.filter(z=>c.fz[z]>0))}.</span>`:''}</button>`}
+const cpRules=()=>`<div class="card"><h3>How carpool credits work</h3><div class="rows">
+  <div class="rw"><span>Passenger, from light to very heavy traffic</span><b>${P.cpPassBase} to ${P.cpPassBase+P.cpPassCong}</b></div>
+  <div class="rw"><span>Driver, from light to very heavy traffic</span><b>${P.cpDrvBase} to ${P.cpDrvBase+P.cpDrvCong}</b></div>
+  <div class="rw"><span>Credits with 2 / 3 / 4+ in the car</span><b>×${P.cpOcc.join(' / ×')}</b></div>
+  <div class="rw"><span>Seat price and congestion fee</span><b>shared by all in the car</b></div></div>
+  <p class="fine" style="margin-top:8px">Traffic is read from the same forecast that prices the congestion fee. No discount is applied automatically: you spend the credits on mobility discounts, on the ride itself, or in shops. With the streak bonus, no one gets more than €${P.incentive} for a trip. Shared ride-hailing earns no credits.</p></div>`;
+/* what a driver earns and charges, for the offer form */
+function cpPrev(rid,veh,seats){const c=ctx(),x=cgOf(rid,c.t),cost=tripCost(rid,veh),cr=n=>withBonus([{n:Math.min(cpCr('drv',n,x,c.bf),P.tripCap)}]).reduce((a,y)=>a+y.n,0);
+  return `<div class="rows"><div class="rw"><span>Trip cost, ${veh==='electric'?'charging':'fuel'} plus tolls</span><b>${eur(cost)}</b></div>
+    <div class="rw"><span>Seat price with 1 passenger</span><b>${eur(seatOf(cost,2))}</b></div>${seats>1?`<div class="rw"><span>Seat price with all ${seats} seats filled</span><b>${eur(seatOf(cost,seats+1))}</b></div>`:''}
+    <div class="rw"><span>You earn now, ${cgTxt(x)} traffic, 1 passenger</span><b>${crChip(cr(2))}</b></div>${seats>1?`<div class="rw"><span>You earn with all ${seats} seats filled</span><b>${crChip(cr(seats+1))}</b></div>`:''}</div>`}
 V.carpool=()=>{const c=ctx(),k=S.cp.tab,rid=S.cp.route,R=ROUTES[rid],U=S.trav;
   const tabs=`<div class="tabs2" role="group" aria-label="Carpool">${[['find','Find a ride'],['offer','Offer your car']].map(([x,l])=>`<button data-act="cpTab" data-arg="${x}" aria-pressed="${k===x}">${l}</button>`).join('')}</div>`;
   const sel=`<div><label class="lab" for="cpRoute">Trip</label><select id="cpRoute">${Object.entries(ROUTES).map(([id,r])=>`<option value="${id}" ${id===rid?'selected':''}>${r.label}</option>`).join('')}</select></div>`;
@@ -1638,7 +1677,7 @@ V.carpool=()=>{const c=ctx(),k=S.cp.tab,rid=S.cp.route,R=ROUTES[rid],U=S.trav;
     ${drv.length?`<div class="spread" style="margin:2px 4px 0"><span class="h3">${drv.length} drivers sharing now</span><span class="src">greenest first</span></div>${drv.map(cpRow).join('')}`
       :`<div class="card"><p class="sub">No one shares a car on this trip right now. Offer the free seats in yours, or check public transport in Plan.</p><button class="btn ghost" data-act="cpTab" data-arg="offer" style="margin-top:10px">Offer your car</button></div>`}
     ${cpRules()}</div>`;
-  const veh='petrol',cap=seatCap(rid,veh),mine=U.offers.filter(o=>o.rid===rid),earn=withBonus([{n:r5(P.cpDriver*c.bf)}]),et=earn.reduce((a,x)=>a+x.n,0);
+  const veh='petrol',mine=U.offers.filter(o=>o.rid===rid);
   return `<div class="pad">${tabs}
     <div class="card"><h3>Share your car</h3><p class="sub">Driving anyway with free seats? List them and people going your way can ride with you.</p>
       <div class="fgrid" style="margin-top:12px"><div class="full">${sel}</div>
@@ -1648,12 +1687,12 @@ V.carpool=()=>{const c=ctx(),k=S.cp.tab,rid=S.cp.route,R=ROUTES[rid],U=S.trav;
         <div class="fld full"><label class="lab" for="cpTo">Going to</label><input id="cpTo" type="text" value="${R.to}" autocomplete="off"></div>
         <div class="fld"><label class="lab" for="cpVeh">Car</label><select id="cpVeh">${Object.entries(VEH).map(([v,x])=>`<option value="${v}" ${v===veh?'selected':''}>${x.t}</option>`).join('')}</select></div>
         <div class="fld"><label class="lab" for="cpSeats">Free seats</label><select id="cpSeats">${[1,2,3,4].map(n=>`<option ${n===2?'selected':''}>${n}</option>`).join('')}</select></div>
-        <div class="fld full"><label class="lab" for="cpPrice">Your seat price, up to <span id="cpCap">${eur(cap)}</span></label><input id="cpPrice" type="number" min="0" max="${cap}" step="0.05" value="${Math.min(cap,2).toFixed(2)}" inputmode="decimal"></div></div>
-      <p class="fine" style="margin-top:8px">The cap is the trip’s fuel or charging plus tolls: sharing costs, never a fare.</p>
-      <div class="earn"><span>You earn on each trip with passengers</span><b class="eqn">${earn.length>1?`${earn[0].n} ${pctTxt(earn[1].m)} streak bonus = `:''}${crChip(et)} <small class="src">${cr2e(et)}</small></b></div>
+        </div>
+      <div class="earn" id="cpPrev">${cpPrev(rid,veh,2)}</div>
+      <p class="fine" style="margin-top:8px">The seat price is the trip’s cost shared by everyone in the car, so it falls as seats fill. Credits rise with the traffic on the route and with the people in the car, streak bonus included.</p>
       <button class="btn" data-act="cpPublish" style="margin-top:12px">List my ride</button></div>
-    ${mine.length?`<div class="card"><h3>Your rides</h3><div class="rows">${mine.map(o=>`<div class="rw"><span><b>${o.dep}${o.arr?' – '+o.arr:''}</b>, ${o.from.split(',')[0]} to ${o.to.split(',')[0]}<br><small class="fine">${o.seats} seat${o.seats===1?'':'s'}, ${VEH[o.veh].t.toLowerCase()}, ${eur(o.price)} a seat</small></span><button class="link" data-act="cpWithdraw" data-arg="${o.id}">Withdraw</button></div>`).join('')}</div></div>`:''}
-    ${drv.length?`<div class="card"><h3>Drivers already sharing this trip</h3><div class="rows">${drv.map(o=>`<div class="rw"><span class="row" style="gap:8px">${av(o.drv.name,drvIx(o.drv),28)}${o.drv.name}, ${VEH[o.drv.veh].t.toLowerCase()}</span><b>${eur(o.drv.seat)} a seat</b></div>`).join('')}</div><p class="fine" style="margin-top:8px">A price close to theirs fills your seats faster.</p></div>`:''}
+    ${mine.length?`<div class="card"><h3>Your rides</h3><div class="rows">${mine.map(o=>`<div class="rw"><span><b>${o.dep}${o.arr?' – '+o.arr:''}</b>, ${o.from.split(',')[0]} to ${o.to.split(',')[0]}<br><small class="fine">${o.seats} seat${o.seats===1?'':'s'}, ${VEH[o.veh].t.toLowerCase()}, ${eur(o.price)} a seat when full</small></span><button class="link" data-act="cpWithdraw" data-arg="${o.id}">Withdraw</button></div>`).join('')}</div></div>`:''}
+    ${drv.length?`<div class="card"><h3>Drivers already sharing this trip</h3><div class="rows">${drv.map(o=>`<div class="rw"><span class="row" style="gap:8px">${av(o.drv.name,drvIx(o.drv),28)}${o.drv.name}, ${VEH[o.drv.veh].t.toLowerCase()}</span><b>${eur(o.drv.seat)} a seat, ${o.drv.occ} in the car</b></div>`).join('')}</div><p class="fine" style="margin-top:8px">Their seat price is their trip cost shared by the people in their car.</p></div>`:''}
     ${cpRules()}</div>`};
 
 /* ---------- trip option detail ---------- */
@@ -1824,12 +1863,12 @@ SH.ways=()=>`<div class="hd"><span class="tile">${ic('route')}</span><div><b>How
   <div class="group">${WAYS.map(([k,t,i,d])=>`<button class="gi" data-act="way" data-arg="${k}" role="switch" aria-checked="${!!S.trav.modes[k]}"><span class="tile ${S.trav.modes[k]?'':'n'}">${ic(i)}</span><span class="t"><b>${t}</b><small>${d}</small></span><span class="sw ${S.trav.modes[k]?'on':''}"><i></i></span></button>`).join('')}</div>
   <p class="fine">Asked once when you sign up, and changeable here. Your Green score still compares each trip with driving alone, car or no car.</p>
   <button class="btn" data-act="closeSheet">Done</button>`;
-SH.seat=({id})=>{const o=findOpt(id);if(!o)return'';const d=o.drv,fn=d.name.split(' ')[0],cp=o.legs.find(l=>l.m==='carpool'),c=ctx(),pick=c.t+o.legs[0].min+(o.legs[0].wait||0)+(cp.wait||0),seat=o.costs.find(x=>x.l.startsWith('Seat price'));
+SH.seat=({id})=>{const o=findOpt(id);if(!o)return'';const d=o.drv,fn=d.name.split(' ')[0],cp=o.legs.find(l=>l.m==='carpool'),c=ctx(),pick=c.t+o.legs[0].min+(o.legs[0].wait||0)+(cp.wait||0),seat=o.costs.find(x=>x.l.startsWith('Seat:')),bt=o.costs.find(x=>x.k==='cred');
   return `<div class="hd">${av(d.name,drvIx(d),44)}<div><b>${fn} accepted your request</b><br><small class="fine">${d.model}, ${VEH[d.veh].t.toLowerCase()}</small></div><button class="x" data-act="closeSheet" aria-label="Close">${ic('x')}</button></div>
     <div class="rows"><div class="rw"><span>Pickup</span><b>${cp.a}, ${fmt(pick)}</b></div><div class="rw"><span>Drop-off</span><b>${cp.b}</b></div>
-      <div class="rw"><span>Seat price, set by ${fn}</span><b>${seat?eur(seat.e):'–'}</b></div><div class="rw"><span>Carpool discount, closed account</span><b>${chip('blue','−'+eur(cpDisc(d.occ)))}</b></div>${o.fee?`<div class="rw"><span>Congestion fee share</span><b>${feeChip(eur(o.fee))}</b></div>`:''}
+      <div class="rw"><span>Seat, trip cost shared by ${d.occ}</span><b>${seat?eur(seat.e):'–'}</b></div>${o.fee?`<div class="rw"><span>Congestion fee share</span><b>${feeChip(eur(o.fee))}</b></div>`:''}${bt?`<div class="rw"><span>${bt.l}</span><b>${chip('cr',eur(bt.e))}</b></div>`:''}
       <div class="rw"><span><b>You pay</b></span><b>${eur(o.cost)}</b></div><div class="rw"><span>You earn</span><b>${crChip(o.crN)}</b></div></div>
-    <p class="fine">Drivers set their own seat price, up to the trip’s fuel or charging plus tolls, never a fare. ${fn} receives the full price: the closed account pays the discount. You pay in the app after the ride.</p>
+    <p class="fine">The seat price is ${fn}’s ${d.why} shared by everyone in the car, never a fare. ${bt?`The closed account pays your ${eur(-bt.e)} discount to ${fn}, for your ${bt.cr} credits. `:''}Your credits arrive once both phones confirm the pickup. You pay in the app after the ride.</p>
     <button class="btn" data-act="seatGo" data-arg="${o.id}">Start the trip</button>`};
 const QA=[
   {q:'Why am I offered credits to leave later?',a:()=>{const H=HABITS[S.trav.habit],t=withBonus([{n:70}]).reduce((a,x)=>a+x.n,0);return `Because the 08:20 metro from Arroios is usually full, and you are a regular on it: ${lc1(H.txt)}. Leaving at 08:45 frees a place at the peak, so the city pays you for it from the closed account: 70 credits, ${t} with your streak bonus, worth ${cr2e(t)}. They arrive once your 08:45 to 09:00 check-in at Arroios proves it.`}},
@@ -2039,7 +2078,7 @@ function stepFx(){const F=S.succ,st=F.steps[F.i],el=cur().el;el.classList.remove
 const f1=x=>(+x).toFixed(1);
 function stTrip(L){const o=L.o,R=ROUTES[o.rid],got=L.got,cr=got.reduce((s,x)=>s+x.n,0),base=got.filter(x=>!x.bonus),bon=got.find(x=>x.bonus),bs=base.reduce((s,x)=>s+x.n,0);
   const eq=cr?`<div class="card wfull in" style="--d:760ms"><div class="rows">${base.map(x=>`<div class="rw"><span>${x.moved?'Promised by the offer: '+lc1(x.l):x.l}</span><b>${crChip(x.n)}</b></div>`).join('')}
-      ${bon?`<div class="rw"><span>${bon.l}</span><b>${crChip(bon.n)}</b></div>`:''}${L.disc?`<div class="rw"><span>Carpool discount, already off your fare</span><b>${chip('blue',eur(L.disc))}</b></div>`:''}</div>
+      ${bon?`<div class="rw"><span>${bon.l}</span><b>${crChip(bon.n)}</b></div>`:''}${L.disc?`<div class="rw"><span>Discount you bought with credits, already off your fare</span><b>${chip('cr','−'+eur(L.disc))}</b></div>`:''}</div>
       <div class="eq">${bon?`${bs} credits ${pctTxt(bon.m)} streak bonus = `:''}<b>${cr} credits</b><span>${cr2e(cr)}</span></div></div>`
     :`<div class="card wfull in" style="--d:760ms"><p class="sub">No credits for this trip: credits come only from moving a full peak trip or from carpooling. ${o.ii!=null?'It still counts for your week, your league and Sunday’s draw.':''}</p></div>`;
   return{cap:cr?`Trip complete: ${bon?`${bs} credits plus his ${pctTxt(bon.m)} streak bonus makes ${cr}, worth ${cr2e(cr)}`:`${cr} credits, worth ${cr2e(cr)}`}.`:'Trip complete: no credits, because only moved peak trips and carpools earn them.',fx:cr?380:0,html:`${rodi({size:140,pose:'cheer'})}
@@ -2184,8 +2223,11 @@ const ACT={
   carpool(r){if(r)S.cp.route=r;push('carpool');return 1},
   cpTab(k){S.cp.tab=k},
   cpPublish(){const v=id=>{const e=$('#'+id);return e?e.value:''},R=ROUTES[v('cpRoute')||S.cp.route];if(!R)return;
-    const o={id:'my'+(S.trav.offers.length+1),from:v('cpFrom')||R.from,to:v('cpTo')||R.to,dep:v('cpDep')||'08:00',arr:v('cpArr'),seats:+v('cpSeats')||1,price:+v('cpPrice')||0,veh:v('cpVeh')||'petrol',rid:S.cp.route};
-    o.price=clamp(r2(o.price),0,seatCap(o.rid,o.veh));S.trav.offers.push(o);toast('Your ride is listed',`${o.seats} seat${o.seats===1?'':'s'} at ${o.dep}, ${eur(o.price)} a seat`,'carpool','g')},
+    const o={id:'my'+(S.trav.offers.length+1),from:v('cpFrom')||R.from,to:v('cpTo')||R.to,dep:v('cpDep')||'08:00',arr:v('cpArr'),seats:+v('cpSeats')||1,veh:v('cpVeh')||'petrol',rid:S.cp.route};
+    o.price=seatOf(tripCost(o.rid,o.veh),o.seats+1);S.trav.offers.push(o);toast('Your ride is listed',`${o.seats} seat${o.seats===1?'':'s'} at ${o.dep}, ${eur(o.price)} a seat when full`,'carpool','g')},
+  /* spend credits on a discount for a carpool ride; tapping the same one again cancels it */
+  cpBuy(a){const [id,cr]=a.split('|'),n=+cr,U=S.trav;if(U.cpBuy&&U.cpBuy.id===id&&U.cpBuy.cr===n){U.cpBuy=null;return}
+    if(U.credits<n)return;U.cpBuy={id,cr:n,eur:r2(n*P.cv)};toast('Discount added',`${eur(n*P.cv)} off this ride for ${n} credits, spent when the ride is proven`,'carpool','g')},
   cpWithdraw(id){S.trav.offers=S.trav.offers.filter(o=>o.id!==id)},
   /* employer */
   shSeats(v){const[id,d]=v.split('|'),sh=S.emp.shuttles.find(x=>x.id===id);if(sh)sh.open=clamp(sh.open+ +d,0,sh.seats-sh.use[0][1])},
@@ -2227,7 +2269,7 @@ function finishTrip(){const T=S.trip,o=T.o,R=ROUTES[o.rid],U=S.trav,before={cred
   o.costs.forEach(x=>{
     if(x.k==='fee'){feeIn(x.e,'Congestion fee billed, '+lc1(o.name));U.bill.push({l:x.l+', '+fmt(T.t0),e:x.e,k:'fee'})}
     else if(x.k==='est'&&x.e>0&&!x.l.startsWith('Fuel'))U.bill.push({l:x.l,e:x.e,k:'item'});
-    else if(x.k==='fund'&&x.cpd){disc=payDirect(-x.e,'Carpool discount paid to '+o.drv.name);U.bill.push({l:'Carpool discount, closed account',e:-disc,k:'fund'})}
+    else if(x.k==='cred'){const n=Math.min(x.cr,U.credits);pay(U,n,'Carpool discount bought with credits, paid to '+o.drv.name);disc=r2(n*P.cv);U.bill.push({l:x.l,e:-disc,k:'fund'});U.cpBuy=null}
     else if(x.k==='fund'){const v=U.vouchers.find(v=>v.kind==='mob'&&!v.used);if(v){v.used=true;U.bill.push({l:'Voucher used',e:x.e,k:'fund'})}}});
   /* the moved-trip credit is paid only if the tap fell inside the committed window; the streak bonus is worked out on what is paid */
   const base=o.cr.filter(x=>!x.bonus&&(!x.moved||(T.mv&&T.mv.tap>=T.mv.w0&&T.mv.tap<=T.mv.w1)));
@@ -2265,7 +2307,7 @@ function check(){const e=[],a=acct(),L=S.acct.log,sum=k=>L.filter(x=>x.kind===k)
   if(a.free<-.01&&L.some(x=>x.kind==='res'||x.kind==='dis'))e.push('pool overdrawn');
   return e}
 
-const APP_URL='https://claude.ai/artifact/Ah6Uc6vCghH8WREEmtLXnr';
+const APP_URL='https://nova-be.github.io/Novabe/';
 /* when the file is served from a public host, share that address; otherwise the link set at build time */
 const SHARE_URL=/^https?:$/.test(location.protocol)&&!/claude|anthropic|localhost|127\.0\.0\.1/.test(location.hostname)?location.origin+location.pathname:APP_URL;
 function qrSvg(url){try{const q=qrcode(0,'M');q.addData(url);q.make();const n=q.getModuleCount();let d='';
@@ -2280,7 +2322,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(
   if(DEMO.playing&&!DEMO.synthetic&&b.closest('#app'))demoPause();
   const r=ACT[a](b.dataset.arg,b);if(!r)refresh()});
 document.addEventListener('change',e=>{if(e.target.id==='tripSel'){ACT.route(e.target.value);refresh()}
-  else if(e.target.id==='cpRoute'){S.cp.route=e.target.value;refresh()}else if(e.target.id==='cpVeh'||e.target.id==='cpSeats'){const pr=$('#cpPrice'),cap=seatCap(S.cp.route,$('#cpVeh').value);if(pr){pr.max=cap;if(+pr.value>cap)pr.value=cap.toFixed(2)}const k=$('#cpCap');if(k)k.textContent=eur(cap)}else if(e.target.id==='delSel'){ACT.deliv(e.target.value);refresh()}
+  else if(e.target.id==='cpRoute'){S.cp.route=e.target.value;refresh()}else if(e.target.id==='cpVeh'||e.target.id==='cpSeats'){const pv=$('#cpPrev');if(pv)pv.innerHTML=cpPrev(S.cp.route,$('#cpVeh').value,+$('#cpSeats').value)}else if(e.target.id==='delSel'){ACT.deliv(e.target.value);refresh()}
   else if(e.target.id==='habitSel'){S.trav.habit=e.target.value;PANEL.lock=true;refresh();PANEL.lock=false;panelOutputs()}});
 document.addEventListener('input',e=>{const id=e.target.id,v=+e.target.value;
   if(id==='inflow')S.acct.inflow=v;else if(id==='clockR'){if(S.trip||S.job)return;S.clock=v}else if(id==='feeR')P.feeMax=v;else if(id==='crowdR')P.crowdOn=v;else return;
@@ -2375,13 +2417,17 @@ const CH={trav:[
   {t:'Marta’s match',async run(){await say('Her route joins his at the Nova SBE gate and leaves at Cais do Sodré, where she heads on to Parque das Nações.');await nap(2900);
     const L=options('r3',ctx()),g=id=>(L.find(o=>o.id===id)||{}).ii;
     await reveal('.vehcmp',.5);await say(`The vehicle counts: her electric car scores ${g('cp-marta')}, Carolina’s hybrid ${g('cp-carolina')} and Alessandro’s petrol car ${g('cp-alessandro')}.`);await nap(2900);
-    await reveal('.vehcmp + .card',.5);await say('Marta sets the seat price, up to the trip’s charging plus tolls. The closed account pays €1.00 of it as his carpool discount, and he earns 20 credits.');await nap(3000);
-    await tap('[data-act="request"]');await nap(900);await say('Marta accepts. She receives her full price; Miguel pays the rest.');await nap(2200);
+    const om=options('r3',ctx()).find(x=>x.id==='r3-cp-marta');
+    await reveal('.vehcmp + .card',.5);await say('The seat price is Marta’s charging shared by the two people in the car, plus his half of the Baixa–Santos fee. Nothing is discounted automatically.');await nap(3000);
+    await reveal('.vehcmp + .card + .card',.5);await say(`Traffic on the route is heavy, so carpooling pays more now: ${om.crN} credits for him, more for Marta as the driver.`);await nap(2800);
+    await reveal('.cpbuy',.5);await say('He can spend credits on this very ride. He takes €0.50 off for 50 credits.');await tap('[data-act="cpBuy"][data-arg="r3-cp-marta|50"]');await nap(2400);
+    await reveal('.occ',.5);await say('A fuller car would cost each of them less and earn them more credits.');await nap(2600);
+    await tap('[data-act="request"]');await nap(900);await say('Marta accepts. She gets her full share of the cost; the closed account pays the €0.50 for his credits.');await nap(2400);
     await tap('[data-act="seatGo"]');await nap(1300)}},
   {t:'Ride with Marta',async run(){await nap(1400);await say('At the pickup he holds his phone near Marta’s: both phones check in, which proves the shared stretch.');await nap(1600);await proveAll(1000);await successRun(2700);await nap(1200)}},
   {t:'Share your car',async run(){await tap('#tabbar [data-arg="today"]');await nap(700);await tap('button.ways[data-act="carpool"]');await say('Carpool has its own place in the app: find a ride, or offer the free seats in your own car.');await nap(2600);
-    await reveal('.cprow',.45);await say('Each driver shows the seat price, the carpool discount and what the passenger pays.');await nap(2600);
-    await tap('[data-act="cpTab"][data-arg="offer"]');await nap(700);await say('A driver enters departure, arrival, free seats and a price, up to the trip’s fuel plus tolls. Each trip with passengers earns 150 credits plus the streak bonus.');await nap(3200);
+    await reveal('.cprow',.45);await say('Each driver shows the seat price, the share of the congestion fee, what the passenger pays and the credits earned.');await nap(2600);
+    await tap('[data-act="cpTab"][data-arg="offer"]');await nap(700);await say('A driver enters departure, arrival and free seats. The seat price is the trip cost shared by everyone in the car, and the credits rise with the traffic and with every seat filled.');await nap(3200);
     await tap('[data-act="cpPublish"]');await nap(1800);await tap('.back');await nap(600)}},
   {t:'Spend it in Chiado',async run(){await tap('#tabbar [data-arg="rewards"]');await say('His balance shows credits and euros: 100 credits are €1. Rewards follow where his trips end.');await nap(2600);
     await tap('[data-act="offer"][data-arg="c1"]');await nap(900);await say('Every shop pays 20% of its discount; the closed account pays the rest, for the credits he spends.');await nap(2600);await tap('[data-act="redeem"]');await nap(2200);
@@ -2466,14 +2512,13 @@ function scorePanel(){const o=rulesOut();
     <div class="kv" id="acctKv" style="margin-top:12px">${acctKv()}</div>
     <div class="prow"><button class="pbtn" data-act="resetRules">Reset the rules</button></div>
     <h2 style="margin-top:22px">How it scores</h2><div id="scoreTbl">${scoreTable()}</div>
-    <h3>What earns credits</h3><div class="kv"><span>Moving a full peak trip</span><b>the offer, e.g. 70 credits</b><span>Carpool passenger</span><b>${P.cpDisc.map(eur).join(' / ')} discount + ${P.cpPass} credits</b><span>Carpool driver</span><b>${P.cpDriver} credits</b>
-      <span>Streak bonus</span><b>${pctTxt(P.streakStep)} per Green Week, cap ${pctTxt(P.streakCap)}, scaled by the budget</b><span>Cap per trip</span><b>${P.tripCap} credits, under €${P.incentive} per person</b><span>Conversion</span><b>100 credits = €1</b><span>Green score, modes, combinations</span><b>no credits</b></div>
+    <h3>What earns credits</h3><div class="kv"><span>Moving a full peak trip</span><b>the offer, e.g. 70 credits</b><span>Carpool passenger</span><b>${P.cpPassBase}–${P.cpPassBase+P.cpPassCong} credits by traffic on the route, ×${P.cpOcc.join(' / ×')} with 2 / 3 / 4+ in the car; no automatic discount</b><span>Carpool driver</span><b>${P.cpDrvBase}–${P.cpDrvBase+P.cpDrvCong} credits, same multipliers; seat price = trip cost shared by all in the car</b><span>Discounts on a ride</span><b>bought with credits: 50, 100 or 150 credits for €0.50, €1 or €1.50 off</b><span>Streak bonus</span><b>${pctTxt(P.streakStep)} per Green Week, cap ${pctTxt(P.streakCap)}, scaled by the budget</b><span>Cap per trip</span><b>${P.tripCap} credits, under €${P.incentive} per person</b><span>Conversion</span><b>100 credits = €1</b><span>Green score, modes, combinations</span><b>no credits</b></div>
     <h3>The weekly game</h3><div class="kv"><span>Green trip</span><b>Green score ${P.greenMin}+</b><span>Green Week</span><b>${P.greenNeeded} green trips</b><span>Strike or outage day</span><b>shielded</b><span>Freezes</span><b>1 a month</b>
       <span>League score</span><b>average Green score, ${P.leagueMin}+ trips</b><span>League</span><b>about 30 people, top ${PROMO} up, bottom ${RELEG} down</b><span>Resets weekly</span><b>league and draw; the streak carries over</b>
       <span>Draw tickets, max ${P.ticketsMax}</span><b>Green Week; weekly score ${P.club}+; a mission or kept pledge</b><span>Sunday’s draw</span><b>${PRIZES.map(p=>p[0]+' × '+lc1(p[1])).join('; ')}</b><span>Prize cost</span><b>${eur(prizeCost())} a week, closed account</b></div>
     <h3>Fees and shops</h3><div class="kv"><span>Congestion fee, cars</span><b>${feeRange()} a passage, set by the forecast; €0 when traffic flows</b><span>Charging hours</span><b>${winTxt('fee')}, working days</b><span>Charged areas</span><b>Avenidas Novas, Baixa–Santos, Parque das Nações; A5, IC19, A1</b><span>Carpools</span><b>fee split among everyone in the car</b><span>Residents</span><b>${P.resFree} free entries a year, then a reduced fee (Milan’s figure; the city sets it)</b><span>Delivery fee, vans</span><b>${eur(P.kmRate)}/km + ${eur(P.stopRate)}/stop, ${winTxt('del')}</b><span>Average, store replenishment van</span><b>${eur(P.vanShopDay)}/day</b><span>Average, parcel distribution van</span><b>${eur(P.vanParcelDay)}/day</b>
       <span>Municipal cargo bike</span><b>free, closed account</b><span>Shop rewards</span><b>shop ${pct(P.shopShare)}, closed account ${pct(1-P.shopShare)}</b><span>Parcels on the bus</span><b>coming soon</b></div>
-    <h3>The closed account</h3><p class="p">Congestion and delivery fees flow in. The account pays credits, streak bonuses, carpool discounts, draw prizes, free cargo bikes and its ${pct(1-P.shopShare)} of shop rewards. Credits are reserved when issued and paid out when spent.</p>`}
+    <h3>The closed account</h3><p class="p">Congestion and delivery fees flow in. The account pays credits, streak bonuses, the discounts people buy with credits, draw prizes, free cargo bikes and its ${pct(1-P.shopShare)} of shop rewards. Credits are reserved when issued and paid out when spent.</p>`}
 function panelOutputs(){const o=rulesOut();for(const k of['clockOut','feeOut','crowdOut']){const e=$('#'+k);if(e)e.textContent=o[k]}
   const z=$('#zonesNow');if(z)z.textContent='Congestion fees now: '+o.zonesNow;const io=$('#inflowOut');if(io)io.textContent=kEur(S.acct.inflow);
   const k=$('#acctKv');if(k)k.innerHTML=acctKv();const t=$('#scoreTbl');if(t)t.innerHTML=scoreTable()}
